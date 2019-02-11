@@ -7,4 +7,5 @@ description: explain all you did in this commit
 example:
 
 `[2/11/2019 11:35]Added Conventions`
+<br/>
 `description: Made a document about the conventions we use for this project`
