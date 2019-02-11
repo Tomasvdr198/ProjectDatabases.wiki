@@ -1,4 +1,4 @@
-**Git Conventions for this project**
+**Git Conventions for this project** <br/>
 Whenever you commit your code, please commit using the folowing rules.
 
 [date+time]Whatever you did in 2 words
